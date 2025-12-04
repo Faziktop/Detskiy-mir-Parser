@@ -1,0 +1,4319 @@
+[
+  {
+    "id": "6607688",
+    "title": "Кабель для быстрой зарядки Attivio 3в1 Светодиодный",
+    "price": 499,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "Attivio",
+    "article": "CW3905",
+    "rating": 4.8,
+    "review_count": 17,
+    "available_online": false,
+    "link": "https://www.detmir.ru/product/index/id/6607688/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 4.99,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "exclusive",
+        "title": "ТОЛЬКО У НАС",
+        "short_title": ""
+      }
+    ]
+  },
+  {
+    "id": "6312968",
+    "title": "Кабель Perfeo для iPhone USB - 8 PIN Lightning белый длина 1 м. I4301",
+    "price": 260,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "Perfeo",
+    "article": "I4301",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6312968/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 2.6,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "6170313",
+    "title": "Переходник Attivio 3в1 Заяц",
+    "price": 199,
+    "currency": "RUB",
+    "old_price": 699,
+    "discount_percentage": 72,
+    "brand": "Attivio",
+    "article": "CW3901",
+    "rating": 5,
+    "review_count": 34,
+    "available_online": false,
+    "link": "https://www.detmir.ru/product/index/id/6170313/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 1.99,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "exclusive",
+        "title": "ТОЛЬКО У НАС",
+        "short_title": ""
+      }
+    ]
+  },
+  {
+    "id": "4579327",
+    "title": "Кабель REXANT USB - Lightning копия 1:1 1 метр в белой ПВХ оплетке",
+    "price": 321,
+    "currency": "RUB",
+    "old_price": 429,
+    "discount_percentage": 25,
+    "brand": "REXANT",
+    "article": "18-0001",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4579327/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 3.21,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4577062",
+    "title": "Кабель REXANT USB - Lightning 1 метр в серебристой нейлоновой оплетке",
+    "price": 441,
+    "currency": "RUB",
+    "old_price": 589,
+    "discount_percentage": 25,
+    "brand": "REXANT",
+    "article": "18-7051",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4577062/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 4.41,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "6312976",
+    "title": "Кабель Perfeo USB2.0 A вилка - Micro USB вилка черно-белый длина 1 м. U4801",
+    "price": 260,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "Perfeo",
+    "article": "U4801",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6312976/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 2.6,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "6312945",
+    "title": "Кабель Perfeo для iPhone USB - 8 PIN Lightning синий длина 1 м. I4311",
+    "price": 260,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "Perfeo",
+    "article": "I4311",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6312945/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 2.6,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "6312943",
+    "title": "Кабель Perfeo для iPhone USB - 8 PIN Lightning красный длина 1 м. I4309",
+    "price": 280,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "Perfeo",
+    "article": "I4309",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6312943/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 2.8,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "6312931",
+    "title": "Кабель Perfeo для iPhone USB - 8 PIN Lightning золото длина 1 м. I4307",
+    "price": 260,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "Perfeo",
+    "article": "I4307",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6312931/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 2.6,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "6312934",
+    "title": "Кабель Perfeo для iPhone USB - 8 PIN Lightning серебро длина 1 м. I4305",
+    "price": 260,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "Perfeo",
+    "article": "I4305",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6312934/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 2.6,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "6312940",
+    "title": "Кабель Perfeo USB2.0 A вилка - Micro USB вилка серый длина 1 м. бокс U4806",
+    "price": 260,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "Perfeo",
+    "article": "U4806",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6312940/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 2.6,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "6311918",
+    "title": "Кабель Perfeo USB2.0 A вилка - Micro USB вилка длина 3 м. U4003",
+    "price": 250,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "Perfeo",
+    "article": "U4003",
+    "rating": 2,
+    "review_count": 1,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6311918/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 2.5,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "6312970",
+    "title": "Кабель Perfeo USB2.0 A вилка - Mini USB вилка длина 5 м. U4305",
+    "price": 280,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "Perfeo",
+    "article": "U4305",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6312970/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 2.8,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "6312942",
+    "title": "Кабель Perfeo USB2.0 A вилка - Mini USB вилка длина 3 м. U4303",
+    "price": 260,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "Perfeo",
+    "article": "U4303",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6312942/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 2.6,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "6312990",
+    "title": "Кабель Perfeo для iPhone USB - 8 PIN Lightning силикон черный длина 1 м. I4318",
+    "price": 246,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "Perfeo",
+    "article": "I4318",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6312990/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 2.46,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "5066848",
+    "title": "Игровой кабель ARKADE USB C 1 метр",
+    "price": 306,
+    "currency": "RUB",
+    "old_price": 590,
+    "discount_percentage": 48,
+    "brand": "ARKADE",
+    "article": "20212A",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/5066848/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 3.06,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      }
+    ]
+  },
+  {
+    "id": "4576629",
+    "title": "Кабель REXANT USB - Lightning 1 метр в белой ПВХ оплетке",
+    "price": 344,
+    "currency": "RUB",
+    "old_price": 459,
+    "discount_percentage": 25,
+    "brand": "REXANT",
+    "article": "18-1898",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4576629/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 3.44,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "5066847",
+    "title": "Игровой кабель ARKADE MICRO USB 1 метр",
+    "price": 256,
+    "currency": "RUB",
+    "old_price": 694,
+    "discount_percentage": 63,
+    "brand": "ARKADE",
+    "article": "20210A",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/5066847/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 2.56,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      }
+    ]
+  },
+  {
+    "id": "4577061",
+    "title": "Кабель REXANT USB - Lightning 1 метр в металлической оплетке",
+    "price": 359,
+    "currency": "RUB",
+    "old_price": 479,
+    "discount_percentage": 25,
+    "brand": "REXANT",
+    "article": "18-7057",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4577061/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 3.59,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "3959880",
+    "title": "Кабель REXANT USB - microUSB 1 метр в черной ПВХ оплетке",
+    "price": 381,
+    "currency": "RUB",
+    "old_price": 509,
+    "discount_percentage": 25,
+    "brand": "REXANT",
+    "article": "18-4270",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/3959880/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 3.81,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "3959881",
+    "title": "Кабель REXANT USB - microUSB 1 метр с удлиненным штекером",
+    "price": 314,
+    "currency": "RUB",
+    "old_price": 419,
+    "discount_percentage": 25,
+    "brand": "REXANT",
+    "article": "18-4269",
+    "rating": 5,
+    "review_count": 3,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/3959881/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 3.14,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "3959877",
+    "title": "Кабель REXANT USB - Type-C 1 метр в белой ПВХ оплетке",
+    "price": 321,
+    "currency": "RUB",
+    "old_price": 429,
+    "discount_percentage": 25,
+    "brand": "REXANT",
+    "article": "18-1881",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/3959877/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 3.21,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "6137902",
+    "title": "Кабель USB-MicroUSB LDNIO LS422 2м / 2.4 А / медь: 86 жил / угловой коннектор/ нейлоновая оплетка / красный",
+    "price": 490,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "LDNIO",
+    "article": "LD_B4629",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6137902/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 4.9,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "6137895",
+    "title": "Кабель USB-MicroUSB LDNIO LS421 1м / 2.4 А / медь: 86 жил / угловой коннектор/ нейлоновая оплетка / красный",
+    "price": 440,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "LDNIO",
+    "article": "LD_B4623",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6137895/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 4.4,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "6137896",
+    "title": "Кабель USB-Lightning LDNIO LS421 1м / 2.4 А / медь: 86 жил / угловой коннектор/ нейлоновая оплетка / красный",
+    "price": 470,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "LDNIO",
+    "article": "LD_B4624",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6137896/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 4.7,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "6137897",
+    "title": "Кабель USB-MicroUSB LDNIO LS422 2м / 2.4 А / медь: 86 жил / угловой коннектор/ нейлоновая оплетка / серый",
+    "price": 490,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "LDNIO",
+    "article": "LD_B4626",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6137897/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 4.9,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "6137892",
+    "title": "Кабель USB-MicroUSB LDNIO LS421 1м / 2.4 А / медь: 86 жил / угловой коннектор/ нейлоновая оплетка / серый",
+    "price": 440,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "LDNIO",
+    "article": "LD_B4620",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6137892/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 4.4,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "6137893",
+    "title": "Кабель USB-Lightning LDNIO LS421 1м / 2.4 А / медь: 86 жил / угловой коннектор/ нейлоновая оплетка / серый",
+    "price": 470,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "LDNIO",
+    "article": "LD_B4621",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6137893/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 4.7,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "4481361",
+    "title": "Дата-кабель RedLine Type-C - Lightning черный",
+    "price": 261,
+    "currency": "RUB",
+    "old_price": 290,
+    "discount_percentage": 10,
+    "brand": "RedLine",
+    "article": "УТ000016506",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4481361/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 2.61,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4481333",
+    "title": "Дата-кабель RedLine Fit USB - Micro USB синий",
+    "price": 221,
+    "currency": "RUB",
+    "old_price": 295,
+    "discount_percentage": 25,
+    "brand": "RedLine",
+    "article": "УТ000015526",
+    "rating": 5,
+    "review_count": 1,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4481333/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 2.21,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "6175018",
+    "title": "Дата-Кабель RedLine S7 USB – Type-C металлическая обмотка серебристый",
+    "price": 290,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "RedLine",
+    "article": "УТ000031700",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6175018/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 2.9,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "6174782",
+    "title": "Дата-Кабель USAMS SJ396 USB - micro USB 2метра нейлоновая оплетка черный",
+    "price": 200,
+    "currency": "RUB",
+    "old_price": 250,
+    "discount_percentage": 20,
+    "brand": "USAMS",
+    "article": "УТ000021060",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6174782/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 2,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "6495548",
+    "title": "Кабель REXANT USB-A - mini USB 1А 1 метр ПВХ черный",
+    "price": 359,
+    "currency": "RUB",
+    "old_price": 479,
+    "discount_percentage": 25,
+    "brand": "REXANT",
+    "article": "18-4402",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6495548/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 3.59,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "6586479",
+    "title": "Зарядный кабель XIAOMI Mi Braided USB Type-C Cable",
+    "price": 545,
+    "currency": "RUB",
+    "old_price": 790,
+    "discount_percentage": 31,
+    "brand": "XIAOMI",
+    "article": "X18863",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6586479/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 5.45,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "4479860",
+    "title": "Aux-кабель RedLine Spiral белый",
+    "price": 207,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "RedLine",
+    "article": "УТ000015712",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4479860/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 2.07,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "6170314",
+    "title": "Переходник Attivio 3в1 Панда",
+    "price": 249,
+    "currency": "RUB",
+    "old_price": 999,
+    "discount_percentage": 75,
+    "brand": "Attivio",
+    "article": "CW3905",
+    "rating": 5,
+    "review_count": 18,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6170314/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 2.49,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "exclusive",
+        "title": "ТОЛЬКО У НАС",
+        "short_title": ""
+      }
+    ]
+  },
+  {
+    "id": "4481384",
+    "title": "Дата-кабель RedLine USB – 8 – pin для Apple 2 метра черный",
+    "price": 199,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "RedLine",
+    "article": "УТ000009514",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4481384/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 1.99,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "6137887",
+    "title": "Кабель USB-Lightning LDNIO LS551 1м / 2.1 А / медь: 60 жил / плоский / белый",
+    "price": 250,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "LDNIO",
+    "article": "LD_C3828",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6137887/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 2.5,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "3959879",
+    "title": "Кабель REXANT USB - microUSB 1 метр в металлической оплетке",
+    "price": 449,
+    "currency": "RUB",
+    "old_price": 599,
+    "discount_percentage": 25,
+    "brand": "REXANT",
+    "article": "18-4241",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/3959879/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 4.49,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4480214",
+    "title": "Aux-кабель RedLine Spiral черный",
+    "price": 210,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "RedLine",
+    "article": "УТ000015711",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4480214/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 2.1,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4577060",
+    "title": "Кабель REXANT USB - Lightning 1 метр в металлической оплетке",
+    "price": 441,
+    "currency": "RUB",
+    "old_price": 589,
+    "discount_percentage": 25,
+    "brand": "REXANT",
+    "article": "18-4247",
+    "rating": 5,
+    "review_count": 1,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4577060/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 4.41,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4577066",
+    "title": "Кабель REXANT USB - Lightning 1 метр в тканевой оплетке",
+    "price": 389,
+    "currency": "RUB",
+    "old_price": 519,
+    "discount_percentage": 25,
+    "brand": "REXANT",
+    "article": "18-4245",
+    "rating": 5,
+    "review_count": 1,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4577066/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 3.89,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4481328",
+    "title": "Дата-кабель mObility USB – Type-C 3А тканевая оплетка черный",
+    "price": 237,
+    "currency": "RUB",
+    "old_price": 250,
+    "discount_percentage": 5,
+    "brand": "mObility",
+    "article": "УТ000024536",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4481328/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 2.37,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "6311917",
+    "title": "Кабель Perfeo для iPhone USB - 8 PIN Lightning черный длина 1 м. I4303",
+    "price": 185,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "Perfeo",
+    "article": "I4303",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6311917/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 1.85,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "4576630",
+    "title": "Кабель REXANT USB - Lightning 1 метр в джинсовой оплетке",
+    "price": 389,
+    "currency": "RUB",
+    "old_price": 519,
+    "discount_percentage": 25,
+    "brand": "REXANT",
+    "article": "18-4248",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4576630/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 3.89,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4481325",
+    "title": "Дата-кабель mObility USB – Type-C 3А тканевая оплетка белый",
+    "price": 266,
+    "currency": "RUB",
+    "old_price": 280,
+    "discount_percentage": 5,
+    "brand": "mObility",
+    "article": "УТ000024537",
+    "rating": 4,
+    "review_count": 1,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4481325/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 2.66,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "6175019",
+    "title": "Дата-Кабель RedLine USB - 8 – pin для Apple белый",
+    "price": 199,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "RedLine",
+    "article": "УТ000006493",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6175019/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 1.99,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4481373",
+    "title": "Дата-кабель RedLine USB - Type-C 2 метра нейлоновая оплетка синий",
+    "price": 270,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "RedLine",
+    "article": "УТ000014159",
+    "rating": 5,
+    "review_count": 1,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4481373/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 2.7,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4576628",
+    "title": "Кабель REXANT USB - Lightning 1 метр в белой нейлоновой оплетке",
+    "price": 404,
+    "currency": "RUB",
+    "old_price": 539,
+    "discount_percentage": 25,
+    "brand": "REXANT",
+    "article": "18-7056",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4576628/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 4.04,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4577064",
+    "title": "Кабель REXANT USB - Lightning 1 метр в синей нейлоновой оплетке",
+    "price": 314,
+    "currency": "RUB",
+    "old_price": 419,
+    "discount_percentage": 25,
+    "brand": "REXANT",
+    "article": "18-7052",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4577064/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 3.14,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4577065",
+    "title": "Кабель REXANT USB - Lightning 1 метр в синей нейлоновой оплетке",
+    "price": 404,
+    "currency": "RUB",
+    "old_price": 539,
+    "discount_percentage": 25,
+    "brand": "REXANT",
+    "article": "18-7053",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4577065/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 4.04,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4577068",
+    "title": "Кабель REXANT USB - Lightning 1 метр в черной ПВХ оплетке",
+    "price": 321,
+    "currency": "RUB",
+    "old_price": 429,
+    "discount_percentage": 25,
+    "brand": "REXANT",
+    "article": "18-7050",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4577068/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 3.21,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4577067",
+    "title": "Кабель REXANT USB - Lightning 1 метр в черной нейлоновой оплетке",
+    "price": 471,
+    "currency": "RUB",
+    "old_price": 629,
+    "discount_percentage": 25,
+    "brand": "REXANT",
+    "article": "18-7055",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4577067/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 4.71,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4577063",
+    "title": "Кабель REXANT USB - Lightning 1 метр в серой нейлоновой оплетке",
+    "price": 509,
+    "currency": "RUB",
+    "old_price": 679,
+    "discount_percentage": 25,
+    "brand": "REXANT",
+    "article": "18-7054",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4577063/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 5.09,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4481349",
+    "title": "Дата-кабель RedLine Power Delivery Type-C-Type-C белый",
+    "price": 228,
+    "currency": "RUB",
+    "old_price": 240,
+    "discount_percentage": 5,
+    "brand": "RedLine",
+    "article": "УТ000015785",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4481349/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 2.28,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4481372",
+    "title": "Дата-кабель RedLine USB - Type-C 2 метра нейлоновая оплетка серебристый",
+    "price": 251,
+    "currency": "RUB",
+    "old_price": 265,
+    "discount_percentage": 5,
+    "brand": "RedLine",
+    "article": "УТ000014156",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4481372/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 2.51,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4481365",
+    "title": "Дата-кабель RedLine USB - micro USB 2 метра оплетка экокожа синий",
+    "price": 243,
+    "currency": "RUB",
+    "old_price": 270,
+    "discount_percentage": 10,
+    "brand": "RedLine",
+    "article": "УТ000014172",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4481365/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 2.43,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4481364",
+    "title": "Дата-кабель RedLine USB - micro USB 2 метра оплетка экокожа коричневый",
+    "price": 225,
+    "currency": "RUB",
+    "old_price": 265,
+    "discount_percentage": 15,
+    "brand": "RedLine",
+    "article": "УТ000014170",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4481364/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 2.25,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4483565",
+    "title": "Дата-кабель RedLine USB - micro USB черный",
+    "price": 120,
+    "currency": "RUB",
+    "old_price": 160,
+    "discount_percentage": 25,
+    "brand": "RedLine",
+    "article": "УТ000002814",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4483565/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 1.2,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "6174783",
+    "title": "Дата-Кабель USAMS U35 USB - Micro USB черный",
+    "price": 174,
+    "currency": "RUB",
+    "old_price": 249,
+    "discount_percentage": 30,
+    "brand": "USAMS",
+    "article": "УТ000019992",
+    "rating": 5,
+    "review_count": 1,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6174783/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 1.74,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "3959878",
+    "title": "Кабель REXANT USB - microUSB 1 метр в синей джинсовой оплетке",
+    "price": 464,
+    "currency": "RUB",
+    "old_price": 619,
+    "discount_percentage": 25,
+    "brand": "REXANT",
+    "article": "18-1163",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/3959878/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 4.64,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4481347",
+    "title": "Дата-кабель RedLine LX13 Zync alloy USB - Lightning черный",
+    "price": 280,
+    "currency": "RUB",
+    "old_price": 400,
+    "discount_percentage": 30,
+    "brand": "RedLine",
+    "article": "УТ000014185",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4481347/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 2.8,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4483567",
+    "title": "Дата-кабель RedLine USB - micro USB 2 метра черный",
+    "price": 199,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "RedLine",
+    "article": "УТ000009511",
+    "rating": 5,
+    "review_count": 1,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4483567/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 1.99,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4722929",
+    "title": "Дата-кабель mObility USB - Lightning белый скручивание на магнитах",
+    "price": 470,
+    "currency": "RUB",
+    "old_price": 495,
+    "discount_percentage": 5,
+    "brand": "mObility",
+    "article": "УТ000021320",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4722929/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 4.7,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "3959876",
+    "title": "Кабель REXANT USB - Type-C 1 метр в белой ПВХ оплетке",
+    "price": 321,
+    "currency": "RUB",
+    "old_price": 429,
+    "discount_percentage": 25,
+    "brand": "REXANT",
+    "article": "18-1895",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/3959876/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 3.21,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "3959874",
+    "title": "Кабель REXANT USB - Type-C 1 метр в коричневой кожаной оплетке",
+    "price": 441,
+    "currency": "RUB",
+    "old_price": 589,
+    "discount_percentage": 25,
+    "brand": "REXANT",
+    "article": "18-1897",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/3959874/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 4.41,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4481348",
+    "title": "Дата-кабель RedLine LX13 Zync alloy USB - Type-C черный",
+    "price": 288,
+    "currency": "RUB",
+    "old_price": 320,
+    "discount_percentage": 10,
+    "brand": "RedLine",
+    "article": "УТ000014184",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4481348/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 2.88,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "6312959",
+    "title": "Кабель Perfeo USB2.0 A вилка - Micro USB вилка длина 1 м. U4001",
+    "price": 200,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "Perfeo",
+    "article": "U4001",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6312959/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 2,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "4481387",
+    "title": "Дата-кабель RedLine USB-Type-C 2А черный",
+    "price": 255,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "RedLine",
+    "article": "УТ000028605",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4481387/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 2.55,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "6175020",
+    "title": "Дата-Кабель mObility USB - micro USB оплетка PVC белый",
+    "price": 159,
+    "currency": "RUB",
+    "old_price": 199,
+    "discount_percentage": 20,
+    "brand": "mObility",
+    "article": "УТ000024697",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6175020/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 1.59,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "6322382",
+    "title": "Кабель для телефона QUIVIRA USB Type-C на Type-C 100w белый",
+    "price": 466,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "QUIVIRA",
+    "article": "2USBC",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6322382/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 4.66,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "6175014",
+    "title": "Дата-Кабель RedLine USB-A - Type-C 1метр 2А белый",
+    "price": 199,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "RedLine",
+    "article": "УТ000033508",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6175014/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 1.99,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "6140153",
+    "title": "Дата-кабель RedLine USB - 8 – pin для Apple L-образный красный",
+    "price": 199,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "RedLine",
+    "article": "УТ000031534",
+    "rating": 5,
+    "review_count": 1,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6140153/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 1.99,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4481323",
+    "title": "Дата-кабель mObility USB – microUSB 3А тканевая оплетка синий",
+    "price": 210,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "mObility",
+    "article": "УТ000024534",
+    "rating": 5,
+    "review_count": 2,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4481323/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 2.1,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4483559",
+    "title": "Дата-кабель RedLine USB - Type-C черный",
+    "price": 120,
+    "currency": "RUB",
+    "old_price": 160,
+    "discount_percentage": 25,
+    "brand": "RedLine",
+    "article": "УТ000010553",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4483559/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 1.2,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4481340",
+    "title": "Дата-кабель RedLine Loop USB - Micro USB красный",
+    "price": 150,
+    "currency": "RUB",
+    "old_price": 250,
+    "discount_percentage": 40,
+    "brand": "RedLine",
+    "article": "УТ000016354",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4481340/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 1.5,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4481359",
+    "title": "Дата-кабель RedLine Spiral USB - Micro USB белый",
+    "price": 183,
+    "currency": "RUB",
+    "old_price": 305,
+    "discount_percentage": 40,
+    "brand": "RedLine",
+    "article": "УТ000026702",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4481359/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 1.83,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "4481334",
+    "title": "Дата-кабель RedLine Fit USB - Micro USB черный",
+    "price": 152,
+    "currency": "RUB",
+    "old_price": 190,
+    "discount_percentage": 20,
+    "brand": "RedLine",
+    "article": "УТ000015523",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4481334/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 1.52,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "6322376",
+    "title": "Кабель для телефона QUIVIRA lightning-usb",
+    "price": 161,
+    "currency": "RUB",
+    "old_price": 179,
+    "discount_percentage": 10,
+    "brand": "QUIVIRA",
+    "article": "8pin_1m",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6322376/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 1.61,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "4483568",
+    "title": "Дата-кабель RedLine USB - micro USB 2 метра белый",
+    "price": 120,
+    "currency": "RUB",
+    "old_price": 150,
+    "discount_percentage": 20,
+    "brand": "RedLine",
+    "article": "УТ000009512",
+    "rating": 5,
+    "review_count": 7,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4483568/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 1.2,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "6477628",
+    "title": "Кабель USB Type-C HAVIT CB623C",
+    "price": 390,
+    "currency": "RUB",
+    "old_price": 520,
+    "discount_percentage": 25,
+    "brand": "HAVIT",
+    "article": "201008001910723",
+    "rating": 4,
+    "review_count": 2,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6477628/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 3.9,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-22% по коду СЧАСТЬЕ",
+        "short_title": "-22% по коду СЧАСТЬЕ"
+      }
+    ]
+  },
+  {
+    "id": "4481357",
+    "title": "Дата-кабель RedLine S7 USB-8-pin для Apple металлическая обмотка черный",
+    "price": 326,
+    "currency": "RUB",
+    "old_price": 384,
+    "discount_percentage": 15,
+    "brand": "RedLine",
+    "article": "УТ000012472",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4481357/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 3.26,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "6322381",
+    "title": "Кабель для телефона QUIVIRA Micro USB 1 метр белый",
+    "price": 189,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "QUIVIRA",
+    "article": "MicUSB1",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6322381/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 1.89,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "4481350",
+    "title": "Дата-кабель RedLine Power Delivery Type-C-Type-C черный",
+    "price": 228,
+    "currency": "RUB",
+    "old_price": 240,
+    "discount_percentage": 5,
+    "brand": "RedLine",
+    "article": "УТ000015784",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/4481350/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 2.28,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "6515412",
+    "title": "Кабель USB Type C lightning Ergolux ELX-CDC07-C02",
+    "price": 480,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "Ergolux",
+    "article": "15248",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6515412/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 4.8,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-11% по коду ПОДАРОК",
+        "short_title": "-11% по коду ПОДАРОК"
+      }
+    ]
+  },
+  {
+    "id": "5066846",
+    "title": "Игровой кабель ARKADE iOS Lightning 1 метр",
+    "price": 819,
+    "currency": "RUB",
+    "old_price": 1490,
+    "discount_percentage": 45,
+    "brand": "ARKADE",
+    "article": "20211A",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/5066846/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 8.19,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      }
+    ]
+  },
+  {
+    "id": "6478480",
+    "title": "Кабель Type-C - Type-C SmartiNext для зарядки магнитный черный",
+    "price": 987,
+    "currency": "RUB",
+    "old_price": 1190,
+    "discount_percentage": 17,
+    "brand": "SmartiNext",
+    "article": "SN-CM-TCTC",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6478480/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 9.87,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "6111349",
+    "title": "Дата-кабель HOCO Hoco X25 Soarer USB - MicroUSB черный 80121",
+    "price": 171,
+    "currency": "RUB",
+    "old_price": 202,
+    "discount_percentage": 15,
+    "brand": "hoco",
+    "article": "УТ000023199",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6111349/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 1.71,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "6322377",
+    "title": "Акустический кабель QUIVIRA AUX кабель для машины 1.2 метра 3.5 mini jack",
+    "price": 2449,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "QUIVIRA",
+    "article": "AUX3.5",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6322377/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 24.49,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-22% по коду СЧАСТЬЕ",
+        "short_title": "-22% по коду СЧАСТЬЕ"
+      }
+    ]
+  },
+  {
+    "id": "6122612",
+    "title": "Дата-кабель HOCO кабель RA1 USB - Micro-USB 2.4A черный",
+    "price": 168,
+    "currency": "RUB",
+    "old_price": 210,
+    "discount_percentage": 20,
+    "brand": "hoco",
+    "article": "УТ000022069",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6122612/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 1.68,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "6170315",
+    "title": "Переходник Attivio 3в1 Желтый",
+    "price": 299,
+    "currency": "RUB",
+    "old_price": 699,
+    "discount_percentage": 57,
+    "brand": "Attivio",
+    "article": "CW3904",
+    "rating": 5,
+    "review_count": 26,
+    "available_online": false,
+    "link": "https://www.detmir.ru/product/index/id/6170315/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 2.99,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "exclusive",
+        "title": "ТОЛЬКО У НАС",
+        "short_title": ""
+      }
+    ]
+  },
+  {
+    "id": "6478479",
+    "title": "Кабель Type A - Type-C SmartiNext для зарядки магнитный черный",
+    "price": 1487,
+    "currency": "RUB",
+    "old_price": 1690,
+    "discount_percentage": 12,
+    "brand": "SmartiNext",
+    "article": "SN-CM-TATC",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6478479/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 14.87,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "6122608",
+    "title": "Дата-кабель HOCO RA3 USB-Micro-USB 2.4A нейлон быстрая зарядка черный-золотой",
+    "price": 199,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "hoco",
+    "article": "УТ000022076",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6122608/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 1.99,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-60% по коду СКАЗКА",
+        "short_title": "-60% по коду СКАЗКА"
+      },
+      {
+        "name": "action",
+        "title": "-7% в корзине",
+        "short_title": "-7% в корзине"
+      }
+    ]
+  },
+  {
+    "id": "6662643",
+    "title": "Сетевое зарядное устройство More Choice NC24m",
+    "price": 400,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "More Choice",
+    "article": "NC24m White",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6662643/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 4,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-33% по коды УЛЫБКА",
+        "short_title": "-33% по коду УЛЫБКА"
+      }
+    ]
+  },
+  {
+    "id": "6664953",
+    "title": "Зарядный кабель Disney выдвижной Юбилейный USB - Type-C, Micro USB, Lightning QS-C01",
+    "price": 999,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "Disney",
+    "article": "41000019339",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6664953/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 9.99,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-15% по коду ЗАБОТА",
+        "short_title": "-15% по коду ЗАБОТА"
+      }
+    ]
+  },
+  {
+    "id": "6476382",
+    "title": "Кабель USB Type-C HAVIT c быстрой зарядкой 1 м CB6235 BK",
+    "price": 197,
+    "currency": "RUB",
+    "old_price": 290,
+    "discount_percentage": 32,
+    "brand": "HAVIT",
+    "article": "201008001993035",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6476382/",
+    "promo": true,
+    "is_sale": true,
+    "bonus": 1.97,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-22% по коду СЧАСТЬЕ",
+        "short_title": "-22% по коду СЧАСТЬЕ"
+      }
+    ]
+  },
+  {
+    "id": "6664950",
+    "title": "Зарядный кабель Disney выдвижной Винни-Пух USB - Type-C, Micro USB, Lightning QS-C01",
+    "price": 999,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "Disney",
+    "article": "41000019343",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6664950/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 9.99,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-15% по коду ЗАБОТА",
+        "short_title": "-15% по коду ЗАБОТА"
+      }
+    ]
+  },
+  {
+    "id": "6517825",
+    "title": "USB кабель ё 8 pin 1м Белый",
+    "price": 99,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "ё",
+    "article": "WB240219IPW",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6517825/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 0.99,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  },
+  {
+    "id": "6664952",
+    "title": "Зарядный кабель Disney выдвижной Микки Маус USB - Type-C, Micro USB, Lightning QS-C01",
+    "price": 999,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "Disney",
+    "article": "41000019342",
+    "rating": 0,
+    "review_count": 0,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6664952/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 9.99,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": [
+      {
+        "name": "promocode",
+        "title": "-15% по коду ЗАБОТА",
+        "short_title": "-15% по коду ЗАБОТА"
+      }
+    ]
+  },
+  {
+    "id": "6517828",
+    "title": "USB кабель ё type-C 1м",
+    "price": 175,
+    "currency": "RUB",
+    "old_price": null,
+    "discount_percentage": 0,
+    "brand": "ё",
+    "article": "WB23TC67",
+    "rating": 5,
+    "review_count": 1,
+    "available_online": true,
+    "link": "https://www.detmir.ru/product/index/id/6517828/",
+    "promo": false,
+    "is_sale": false,
+    "bonus": 1.75,
+    "categories": [
+      {
+        "id": "51159",
+        "name": "Бытовая техника и электроника",
+        "level": 1
+      },
+      {
+        "id": "51166",
+        "name": "Портативная и носимая электроника",
+        "level": 2
+      },
+      {
+        "id": "51502",
+        "name": "Аксессуары для смартфонов",
+        "level": 3
+      }
+    ],
+    "main_category": "Аксессуары для смартфонов",
+    "promo_labels": []
+  }
+]
